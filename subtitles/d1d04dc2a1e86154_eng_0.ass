@@ -1,0 +1,289 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.64,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.72,0:00:08.28,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.36,0:00:11.24,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:12.28,0:00:14.00,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.08,0:00:17.40,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.72,0:00:20.60,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.60,0:00:24.76,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.92,0:00:28.68,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.76,0:00:31.16,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.76,0:00:34.76,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.84,0:00:36.72,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.96,0:00:42.68,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:06.88,0:01:08.84,Default,,0,0,0,,{\i1}And our hero{\i0}
+Dialogue: 0,0:01:29.68,0:01:33.88,Default,,0,0,0,,{\i1}In the previous episode, BoBoiBoy and Fang{\i0}\N{\i1}had an egg-and-spoon race!{\i0}
+Dialogue: 0,0:01:33.96,0:01:36.60,Default,,0,0,0,,{\i1}It's obvious that{\i0}\N{\i1}Fang doesn't like BoBoiBoy.{\i0}
+Dialogue: 0,0:01:37.68,0:01:40.00,Default,,0,0,0,,{\i1}The race was tense and suspenseful,{\i0}
+Dialogue: 0,0:01:40.08,0:01:42.68,Default,,0,0,0,,{\i1}but in the end,{\i0}\N{\i1}it was Teacher Papa who won.{\i0}
+Dialogue: 0,0:01:43.44,0:01:44.76,Default,,0,0,0,,{\i1}That's disappointing.{\i0}
+Dialogue: 0,0:01:44.84,0:01:46.64,Default,,0,0,0,,{\i1}Neither was satisfied in the end,{\i0}
+Dialogue: 0,0:01:46.72,0:01:50.32,Default,,0,0,0,,{\i1}so Teacher Papa suggested having{\i0}\N{\i1}a football match this week.{\i0}
+Dialogue: 0,0:01:50.40,0:01:53.96,Default,,0,0,0,,{\i1}Now, let us witness the match{\i0}\N{\i1}between BoBoiBoy, Fang,{\i0}
+Dialogue: 0,0:01:54.04,0:01:56.44,Default,,0,0,0,,{\i1}and dun, dun, dun{\i0}…
+Dialogue: 0,0:01:57.04,0:01:59.68,Default,,0,0,0,,RINTIS ISLAND PRIMARY SCHOOL
+Dialogue: 0,0:02:01.44,0:02:03.00,Default,,0,0,0,,Okay, I'll be the striker.
+Dialogue: 0,0:02:03.08,0:02:05.20,Default,,0,0,0,,You're the keeper. Ying, Yaya, back.
+Dialogue: 0,0:02:05.28,0:02:07.04,Default,,0,0,0,,But I don't even know how to play.
+Dialogue: 0,0:02:07.12,0:02:09.52,Default,,0,0,0,,It's okay. Gopal and I are good at it.
+Dialogue: 0,0:02:09.60,0:02:11.52,Default,,0,0,0,,You can just be the goalpost, then.
+Dialogue: 0,0:02:17.32,0:02:18.48,Default,,0,0,0,,What's this, Yaya?
+Dialogue: 0,0:02:19.28,0:02:21.48,Default,,0,0,0,,Your punishment for hurting your friend.
+Dialogue: 0,0:02:22.40,0:02:23.24,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:02:24.08,0:02:27.72,Default,,0,0,0,,Hold on, don't we need five people\Nto play football?
+Dialogue: 0,0:02:28.52,0:02:31.36,Default,,0,0,0,,That's the thing,\NI've already asked everyone.
+Dialogue: 0,0:02:31.44,0:02:33.88,Default,,0,0,0,,They prefer spectating\Nrather than playing.
+Dialogue: 0,0:02:35.12,0:02:37.92,Default,,0,0,0,,We only have four so far.\NWho else can we ask?
+Dialogue: 0,0:02:38.76,0:02:40.88,Default,,0,0,0,,-There's no one left.\N-Say, Iwan.
+Dialogue: 0,0:02:40.96,0:02:42.80,Default,,0,0,0,,Do you have anyone in mind?
+Dialogue: 0,0:02:45.40,0:02:48.72,Default,,0,0,0,,-Iwan can play!\N-Yay, now there are five of us!
+Dialogue: 0,0:02:48.80,0:02:49.84,Default,,0,0,0,,Let's go and practice.
+Dialogue: 0,0:02:49.92,0:02:51.04,Default,,0,0,0,,-Let's go!\N-Let's go!
+Dialogue: 0,0:02:53.16,0:02:55.48,Default,,0,0,0,,And then, we…
+Dialogue: 0,0:02:58.36,0:03:00.88,Default,,0,0,0,,I'm sure BoBoiBoy will lose the game!
+Dialogue: 0,0:03:03.40,0:03:06.96,Default,,0,0,0,,Excellent, Probe.\NThis idea of yours is excellent!
+Dialogue: 0,0:03:07.04,0:03:08.36,Default,,0,0,0,,Brilliant!
+Dialogue: 0,0:03:09.96,0:03:12.40,Default,,0,0,0,,Let's begin our plan!
+Dialogue: 0,0:03:17.04,0:03:18.92,Default,,0,0,0,,Where are they? No one's here.
+Dialogue: 0,0:03:19.00,0:03:21.60,Default,,0,0,0,,-Maybe the match was called off.\N-Fang! Where are you?
+Dialogue: 0,0:03:25.08,0:03:27.96,Default,,0,0,0,,That's him! They're here!
+Dialogue: 0,0:03:31.92,0:03:35.32,Default,,0,0,0,,-I don't see that Fang around.\N-He must be scared.
+Dialogue: 0,0:03:35.40,0:03:36.64,Default,,0,0,0,,-Who's scared?\N-What?
+Dialogue: 0,0:03:37.56,0:03:39.04,Default,,0,0,0,,Wait, you came alone?
+Dialogue: 0,0:03:39.12,0:03:42.04,Default,,0,0,0,,But you can't play alone!\NYou'll be disqualified!
+Dialogue: 0,0:03:44.56,0:03:47.68,Default,,0,0,0,,Adu Du! What are you doing here?
+Dialogue: 0,0:03:48.40,0:03:53.00,Default,,0,0,0,,I came here to play football. Can't I?
+Dialogue: 0,0:03:54.12,0:03:56.20,Default,,0,0,0,,Why did you invite this square-head?
+Dialogue: 0,0:03:56.28,0:03:58.84,Default,,0,0,0,,How could you team up with him?
+Dialogue: 0,0:03:59.96,0:04:01.08,Default,,0,0,0,,Here's how it went.
+Dialogue: 0,0:04:01.68,0:04:05.24,Default,,0,0,0,,{\i1}The story begins with Fang{\i0}\N{\i1}trying to learn football and failing.{\i0}
+Dialogue: 0,0:04:05.32,0:04:06.52,Default,,0,0,0,,{\an8}BALLS ARE ROUND
+Dialogue: 0,0:04:07.64,0:04:09.92,Default,,0,0,0,,I still don't get it. I'm doomed.
+Dialogue: 0,0:04:10.00,0:04:13.56,Default,,0,0,0,,-I don't even have anyone to team up with.\N-What? You're in need of people?
+Dialogue: 0,0:04:14.40,0:04:15.92,Default,,0,0,0,,Well, you have us.
+Dialogue: 0,0:04:16.72,0:04:19.56,Default,,0,0,0,,But we're technically not people,\NMr. Boss. We are aliens.
+Dialogue: 0,0:04:19.64,0:04:20.72,Default,,0,0,0,,Shut your mouth!
+Dialogue: 0,0:04:20.80,0:04:23.88,Default,,0,0,0,,I heard that you don't know\Nhow to play football.
+Dialogue: 0,0:04:23.96,0:04:26.28,Default,,0,0,0,,Of course I do! Watch this!
+Dialogue: 0,0:04:34.36,0:04:38.60,Default,,0,0,0,,-How was that?\N-That's basketball, not football.
+Dialogue: 0,0:04:39.64,0:04:41.20,Default,,0,0,0,,That was awful.
+Dialogue: 0,0:04:41.28,0:04:46.16,Default,,0,0,0,,After that depressing incident,\Nwe agreed to help each other out!
+Dialogue: 0,0:04:46.24,0:04:48.88,Default,,0,0,0,,You're going to lose, BoBoiBoy!
+Dialogue: 0,0:04:50.64,0:04:53.60,Default,,0,0,0,,Ah Pang, how could you team up\Nwith this boxy creature?
+Dialogue: 0,0:04:53.68,0:04:55.56,Default,,0,0,0,,Did you just call me "Ah Pang"?
+Dialogue: 0,0:04:56.52,0:04:58.64,Default,,0,0,0,,-As long as I win.\N-Yeah right.
+Dialogue: 0,0:04:58.72,0:05:01.00,Default,,0,0,0,,But you only have three people.\NYou need two more.
+Dialogue: 0,0:05:01.08,0:05:05.36,Default,,0,0,0,,Oh, right. Robolabots! Come out!
+Dialogue: 0,0:05:16.96,0:05:18.92,Default,,0,0,0,,Great job.
+Dialogue: 0,0:05:19.00,0:05:20.60,Default,,0,0,0,,Wait, who's this?
+Dialogue: 0,0:05:20.68,0:05:24.40,Default,,0,0,0,,I am Papumpire!
+Dialogue: 0,0:05:24.48,0:05:26.08,Default,,0,0,0,,"Papumpire"?
+Dialogue: 0,0:05:26.16,0:05:30.00,Default,,0,0,0,,Yes! It is me, the umpire of justice!
+Dialogue: 0,0:05:30.08,0:05:32.72,Default,,0,0,0,,Wait, how are you the ump--
+Dialogue: 0,0:05:32.80,0:05:38.00,Default,,0,0,0,,Truth be told, becoming an umpire\Nhas been my ambition since I was little.
+Dialogue: 0,0:05:38.08,0:05:41.36,Default,,0,0,0,,All right, children.\NTell me, what is your ambition?
+Dialogue: 0,0:05:41.44,0:05:42.80,Default,,0,0,0,,I want to be a lawyer!
+Dialogue: 0,0:05:42.88,0:05:44.64,Default,,0,0,0,,I want to be a doctor, Teacher!
+Dialogue: 0,0:05:44.72,0:05:46.44,Default,,0,0,0,,I want to be
+Dialogue: 0,0:05:46.52,0:05:49.44,Default,,0,0,0,,a football umpire!
+Dialogue: 0,0:05:49.52,0:05:53.64,Default,,0,0,0,,I will pull out my yellow card of justice!
+Dialogue: 0,0:05:53.72,0:05:57.04,Default,,0,0,0,,And thus, I will give away a penalty kick
+Dialogue: 0,0:05:57.12,0:06:00.96,Default,,0,0,0,,into the goal of evil!
+Dialogue: 0,0:06:01.04,0:06:03.92,Default,,0,0,0,,Yay! Then it will be an easy win for us!
+Dialogue: 0,0:06:04.00,0:06:06.96,Default,,0,0,0,,That's right! Sir, please let us win.
+Dialogue: 0,0:06:07.04,0:06:08.88,Default,,0,0,0,,We are good and they are evil!
+Dialogue: 0,0:06:10.60,0:06:15.68,Default,,0,0,0,,No, football doesn't recognize\Ngood or evil.
+Dialogue: 0,0:06:15.76,0:06:18.44,Default,,0,0,0,,It only knows
+Dialogue: 0,0:06:18.96,0:06:20.92,Default,,0,0,0,,winners and losers!
+Dialogue: 0,0:06:21.00,0:06:23.76,Default,,0,0,0,,You can't do that, Mr. Papa!\NCan't you let us win?
+Dialogue: 0,0:06:23.84,0:06:26.84,Default,,0,0,0,,Come on, he's an umpire.\NIt's a given that he has to be fair.
+Dialogue: 0,0:06:26.92,0:06:30.48,Default,,0,0,0,,Yes, you're exactly right!
+Dialogue: 0,0:06:30.56,0:06:33.88,Default,,0,0,0,,Hey, Probe. This is going to be hard.\NThere's an umpire!
+Dialogue: 0,0:06:33.96,0:06:37.12,Default,,0,0,0,,Oh no, what's going to happen\Nto our plan, Mr. Boss?
+Dialogue: 0,0:06:37.20,0:06:42.04,Default,,0,0,0,,Enough! Everyone, move to your positions!
+Dialogue: 0,0:06:44.64,0:06:49.96,Default,,0,0,0,,Yes, before we begin,\NI have three things to say!
+Dialogue: 0,0:06:50.04,0:06:53.32,Default,,0,0,0,,First! Do not play dirty!
+Dialogue: 0,0:06:55.20,0:06:58.88,Default,,0,0,0,,Secondly, you aren't allowed\Nto use your powers!
+Dialogue: 0,0:07:01.40,0:07:03.80,Default,,0,0,0,,{\an8}And thirdly!
+Dialogue: 0,0:07:03.88,0:07:08.12,Default,,0,0,0,,Don't ever play with the heart of a man!
+Dialogue: 0,0:07:08.20,0:07:11.84,Default,,0,0,0,,If you don't like someone,\Ndon't act like you do.
+Dialogue: 0,0:07:11.92,0:07:14.20,Default,,0,0,0,,Like asking him to pay for your meal,
+Dialogue: 0,0:07:14.28,0:07:17.24,Default,,0,0,0,,taking care of your cat,\Nor even helping with your assignments.
+Dialogue: 0,0:07:17.32,0:07:19.28,Default,,0,0,0,,Wait, what assignments?
+Dialogue: 0,0:07:20.88,0:07:24.56,Default,,0,0,0,,-Oh no, wrong memo!\N-Awesome.
+Dialogue: 0,0:07:26.32,0:07:30.84,Default,,0,0,0,,All right, are you guys ready?
+Dialogue: 0,0:07:30.92,0:07:31.88,Default,,0,0,0,,-Ready!\N-Ready!
+Dialogue: 0,0:07:34.52,0:07:36.28,Default,,0,0,0,,You may begin!
+Dialogue: 0,0:07:36.36,0:07:38.88,Default,,0,0,0,,Why won't he use the whistle?
+Dialogue: 0,0:07:40.04,0:07:43.48,Default,,0,0,0,,A red card for questioning\Nthe judgment of Papumpire!
+Dialogue: 0,0:07:43.56,0:07:45.08,Default,,0,0,0,,Leave!
+Dialogue: 0,0:07:46.80,0:07:49.16,Default,,0,0,0,,-Here!\N-Got it!
+Dialogue: 0,0:07:55.52,0:07:56.96,Default,,0,0,0,,Stop him, Robolabot!
+Dialogue: 0,0:08:17.28,0:08:18.12,Default,,0,0,0,,Great!
+Dialogue: 0,0:08:18.20,0:08:22.16,Default,,0,0,0,,Not knowing how to kick a ball\Ndoesn't mean that I can't catch it.
+Dialogue: 0,0:08:22.24,0:08:25.88,Default,,0,0,0,,-When did anyone ever say that?\N-Shut it!
+Dialogue: 0,0:08:25.96,0:08:31.32,Default,,0,0,0,,I will use my basketball skills\Nto stop you, BoBoiBoy!
+Dialogue: 0,0:08:33.84,0:08:34.84,Default,,0,0,0,,It's yours, Mr. Boss!
+Dialogue: 0,0:08:39.32,0:08:43.24,Default,,0,0,0,,-Yaya! Iwan! Stop him!\N-Leave it to us!
+Dialogue: 0,0:08:46.56,0:08:48.40,Default,,0,0,0,,Hey, you think that this is dodgeball?
+Dialogue: 0,0:08:49.60,0:08:50.84,Default,,0,0,0,,There goes our hope.
+Dialogue: 0,0:08:50.92,0:08:52.64,Default,,0,0,0,,Hey, kick the ball!
+Dialogue: 0,0:09:03.20,0:09:06.36,Default,,0,0,0,,-Is that it?\N-That was awesome, Gopal!
+Dialogue: 0,0:09:07.48,0:09:09.64,Default,,0,0,0,,-Pass it to me, Gopal!\N-Here!
+Dialogue: 0,0:09:36.08,0:09:40.68,Default,,0,0,0,,Their score in the first half\Nis zero for both of them!
+Dialogue: 0,0:09:40.76,0:09:43.40,Default,,0,0,0,,Now, we're into the second half!
+Dialogue: 0,0:09:53.68,0:09:55.28,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:10:17.24,0:10:18.92,Default,,0,0,0,,Go, BoBoiBoy!
+Dialogue: 0,0:10:20.36,0:10:23.36,Default,,0,0,0,,If this keeps up, we will lose, Mr. Boss.
+Dialogue: 0,0:10:23.44,0:10:25.20,Default,,0,0,0,,We can't let that happen!
+Dialogue: 0,0:10:34.64,0:10:36.12,Default,,0,0,0,,It hurts!
+Dialogue: 0,0:10:37.64,0:10:39.08,Default,,0,0,0,,Mr. Boss!
+Dialogue: 0,0:10:44.92,0:10:48.32,Default,,0,0,0,,Penalty? What happened?\NDid you guys play dirty?
+Dialogue: 0,0:10:48.40,0:10:52.12,Default,,0,0,0,,-Of course not! I didn't even touch him.\N-You box-headed liar!
+Dialogue: 0,0:10:53.64,0:10:57.68,Default,,0,0,0,,My dear Probe,\NI don't think I have much time left.
+Dialogue: 0,0:10:59.16,0:11:02.08,Default,,0,0,0,,How could you, BoBoiBoy?
+Dialogue: 0,0:11:03.36,0:11:05.84,Default,,0,0,0,,Don't leave me, Mr. Boss!
+Dialogue: 0,0:11:07.20,0:11:09.76,Default,,0,0,0,,This is so heartbreaking.
+Dialogue: 0,0:11:11.36,0:11:15.72,Default,,0,0,0,,Don't forget your promise\Nto clean up the store.
+Dialogue: 0,0:11:16.40,0:11:20.00,Default,,0,0,0,,-Please don't say that, Mr. Boss!\N-Hey, Adu Du! The ball!
+Dialogue: 0,0:11:20.08,0:11:22.96,Default,,0,0,0,,-There's no one at the goalpost!\N-Where?
+Dialogue: 0,0:11:34.96,0:11:37.84,Default,,0,0,0,,That is such an evident and apparent lie.
+Dialogue: 0,0:11:37.92,0:11:41.64,Default,,0,0,0,,Yellow card of justice!
+Dialogue: 0,0:11:42.96,0:11:44.56,Default,,0,0,0,,I got fooled.
+Dialogue: 0,0:11:45.48,0:11:46.36,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:11:50.08,0:11:53.00,Default,,0,0,0,,Robolabot, attack!
+Dialogue: 0,0:12:00.60,0:12:03.00,Default,,0,0,0,,Oh no, I don't think I can play anymore.
+Dialogue: 0,0:12:03.80,0:12:06.60,Default,,0,0,0,,Call in the substitute player!
+Dialogue: 0,0:12:07.48,0:12:10.60,Default,,0,0,0,,What should we do?\NWe don't have an extra player.
+Dialogue: 0,0:12:11.96,0:12:12.84,Default,,0,0,0,,Right, I got it!
+Dialogue: 0,0:12:20.24,0:12:23.04,Default,,0,0,0,,How did I get involved in this?
+Dialogue: 0,0:12:24.16,0:12:26.00,Default,,0,0,0,,Maybe it was due to peer pressure?
+Dialogue: 0,0:12:27.32,0:12:30.32,Default,,0,0,0,,Go, take that kick!
+Dialogue: 0,0:12:30.40,0:12:33.24,Default,,0,0,0,,-Come on, Grandpa!\N-I am too old for this.
+Dialogue: 0,0:12:33.32,0:12:35.80,Default,,0,0,0,,It's okay, Tok.\NYou can just kick it slowly.
+Dialogue: 0,0:12:37.96,0:12:42.44,Default,,0,0,0,,Faster, BoBoiBoy! Faster!\NCan't you even catch up to me?
+Dialogue: 0,0:12:43.48,0:12:45.84,Default,,0,0,0,,Awesome, Tok! Here!
+Dialogue: 0,0:12:48.12,0:12:49.08,Default,,0,0,0,,Go and stop them!
+Dialogue: 0,0:12:51.36,0:12:52.76,Default,,0,0,0,,It's yours, Tok!
+Dialogue: 0,0:12:59.80,0:13:02.60,Default,,0,0,0,,Bicycle Kick!
+Dialogue: 0,0:13:03.44,0:13:04.48,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:13:06.48,0:13:10.72,Default,,0,0,0,,Ancient Bicycle Kick!
+Dialogue: 0,0:13:18.92,0:13:20.32,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:13:21.56,0:13:23.04,Default,,0,0,0,,Ow, my poor back…
+Dialogue: 0,0:13:25.40,0:13:28.08,Default,,0,0,0,,Don't do it, BoBoiBoy! That hurts!
+Dialogue: 0,0:13:31.84,0:13:34.16,Default,,0,0,0,,{\an8}Stop! Goodness!
+Dialogue: 0,0:13:34.24,0:13:36.36,Default,,0,0,0,,{\an8}Ouch, I think I broke my back.
+Dialogue: 0,0:13:39.44,0:13:40.80,Default,,0,0,0,,Oh no.
+Dialogue: 0,0:13:42.08,0:13:43.64,Default,,0,0,0,,Step aside!
+Dialogue: 0,0:13:46.48,0:13:51.00,Default,,0,0,0,,It looks like you're left\Nwith only four people on your team!
+Dialogue: 0,0:13:51.08,0:13:53.28,Default,,0,0,0,,It's okay, we already scored two goals.
+Dialogue: 0,0:13:53.36,0:13:56.20,Default,,0,0,0,,-There are only ten minutes left.\N-All right, then.
+Dialogue: 0,0:13:56.28,0:14:00.96,Default,,0,0,0,,If that is what you wish,\Nthe match will be resumed!
+Dialogue: 0,0:14:02.76,0:14:04.08,Default,,0,0,0,,What are we supposed to do?
+Dialogue: 0,0:14:05.36,0:14:06.72,Default,,0,0,0,,I got it, Mr. Boss!
+Dialogue: 0,0:14:07.40,0:14:09.52,Default,,0,0,0,,Yaya, this ball seems to be flat.
+Dialogue: 0,0:14:10.48,0:14:11.72,Default,,0,0,0,,Wait, it is?
+Dialogue: 0,0:14:12.76,0:14:15.12,Default,,0,0,0,,What is all of this?
+Dialogue: 0,0:14:15.20,0:14:18.96,Default,,0,0,0,,You shouldn't play football\Nwith your hands!
+Dialogue: 0,0:14:19.04,0:14:21.60,Default,,0,0,0,,You lied to me, Probe!
+Dialogue: 0,0:14:23.20,0:14:25.36,Default,,0,0,0,,Then kick a ball at me. Here.
+Dialogue: 0,0:14:26.56,0:14:30.28,Default,,0,0,0,,-Here.\N-Powerful Volley Kick!
+Dialogue: 0,0:14:30.36,0:14:32.08,Default,,0,0,0,,You're not allowed to use your--
+Dialogue: 0,0:14:33.16,0:14:34.40,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:14:35.12,0:14:36.20,Default,,0,0,0,,Sorry, Mr. Papa!
+Dialogue: 0,0:14:36.96,0:14:39.32,Default,,0,0,0,,Papumpire! Are you okay?
+Dialogue: 0,0:14:41.64,0:14:45.80,Default,,0,0,0,,-Red card! Off the field!\N-But I didn't mean to!
+Dialogue: 0,0:14:45.88,0:14:49.28,Default,,0,0,0,,-Hey, you were playing dirty!\N-No, I wasn't.
+Dialogue: 0,0:14:49.36,0:14:51.32,Default,,0,0,0,,Wasn't she the one\Nwho knocked out Mr. Papa?
+Dialogue: 0,0:14:54.20,0:14:58.76,Default,,0,0,0,,Great job, Probe! Great job!\NNow they only have three people left!
+Dialogue: 0,0:14:58.84,0:15:03.56,Default,,0,0,0,,The most important thing is that\NPapumpire is now out cold!
+Dialogue: 0,0:15:03.64,0:15:07.84,Default,,0,0,0,,And now all of us can play dirty!
+Dialogue: 0,0:15:33.92,0:15:35.52,Default,,0,0,0,,What? He's so strong.
+Dialogue: 0,0:15:39.64,0:15:40.72,Default,,0,0,0,,Hurry, Mr. Boss!
+Dialogue: 0,0:15:45.80,0:15:48.72,Default,,0,0,0,,Cotton Candy Transformation!
+Dialogue: 0,0:15:50.08,0:15:51.84,Default,,0,0,0,,Yay, I did it!
+Dialogue: 0,0:15:53.72,0:15:55.20,Default,,0,0,0,,Wasn't that amazing?
+Dialogue: 0,0:15:58.36,0:16:00.36,Default,,0,0,0,,Mr. Boss! It's a goal!
+Dialogue: 0,0:16:13.52,0:16:15.68,Default,,0,0,0,,Are you the last one standing?
+Dialogue: 0,0:16:15.76,0:16:18.16,Default,,0,0,0,,You were cheating! Of course I am!
+Dialogue: 0,0:16:18.24,0:16:19.64,Default,,0,0,0,,-Take this!\N-Ouch!
+Dialogue: 0,0:16:33.08,0:16:35.52,Default,,0,0,0,,Lightning Kick!
+Dialogue: 0,0:16:35.60,0:16:38.24,Default,,0,0,0,,Don't bet on it! Do it now, Probe!
+Dialogue: 0,0:16:57.40,0:17:00.16,Default,,0,0,0,,{\an8}I am Robolabolabolabolabot Super King!
+Dialogue: 0,0:17:00.24,0:17:04.88,Default,,0,0,0,,-It's so hard to say the robot's name.\N-It's not that hard. Here.
+Dialogue: 0,0:17:08.08,0:17:10.96,Default,,0,0,0,,-Wasn't that easy?\N-That's enough! Go and score!
+Dialogue: 0,0:17:17.64,0:17:18.52,Default,,0,0,0,,Take this!
+Dialogue: 0,0:17:31.36,0:17:32.72,Default,,0,0,0,,You even have time to dance?
+Dialogue: 0,0:17:34.56,0:17:37.08,Default,,0,0,0,,If we get a draw,\Nwe'll advance to the penalty round.
+Dialogue: 0,0:17:37.16,0:17:39.64,Default,,0,0,0,,How can I stop that huge robot's kick?
+Dialogue: 0,0:17:41.80,0:17:46.08,Default,,0,0,0,,-There are only 30 seconds left!\N-Just admit that you've lost.
+Dialogue: 0,0:17:46.96,0:17:49.28,Default,,0,0,0,,Dream on! Get ready, Iwan!
+Dialogue: 0,0:17:50.84,0:17:51.72,Default,,0,0,0,,Ready, Iwan!
+Dialogue: 0,0:17:54.80,0:17:55.92,Default,,0,0,0,,Get ready, Gopal!
+Dialogue: 0,0:17:58.20,0:17:59.88,Default,,0,0,0,,Gopal! Look out!
+Dialogue: 0,0:18:09.48,0:18:10.88,Default,,0,0,0,,That's awesome, Gopal!
+Dialogue: 0,0:18:24.16,0:18:26.84,Default,,0,0,0,,BoBoiBoy Elemental Split!
+Dialogue: 0,0:18:32.24,0:18:34.32,Default,,0,0,0,,Earth Kick!
+Dialogue: 0,0:18:35.88,0:18:38.00,Default,,0,0,0,,Wait, where did the ball go?
+Dialogue: 0,0:18:40.36,0:18:42.76,Default,,0,0,0,,BoBoiBoy Thunderstorm!
+Dialogue: 0,0:18:42.84,0:18:44.04,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:18:44.12,0:18:46.76,Default,,0,0,0,,Thunderstorm Kick!
+Dialogue: 0,0:18:46.84,0:18:48.04,Default,,0,0,0,,Shadow Tiger!
+Dialogue: 0,0:18:54.88,0:18:57.20,Default,,0,0,0,,-Oh no!\N-We're done for!
+Dialogue: 0,0:19:01.32,0:19:03.92,Default,,0,0,0,,Time for the penalty!
+Dialogue: 0,0:19:04.00,0:19:06.12,Default,,0,0,0,,Penalty? What are we supposed to do?
+Dialogue: 0,0:19:08.76,0:19:12.76,Default,,0,0,0,,At last, I got to defeat you, BoBoiBoy.
+Dialogue: 0,0:19:20.84,0:19:22.48,Default,,0,0,0,,No!
+Dialogue: 0,0:19:25.28,0:19:27.48,Default,,0,0,0,,-You're awesome, Iwan!\N-You're awesome, Iwan!
+Dialogue: 0,0:19:30.00,0:19:33.68,Default,,0,0,0,,The time is up!
+Dialogue: 0,0:19:33.76,0:19:35.96,Default,,0,0,0,,Goodness, my head.
+Dialogue: 0,0:19:41.24,0:19:43.84,Default,,0,0,0,,Do you think it's over, BoBoiBoy?
+Dialogue: 0,0:19:43.92,0:19:48.04,Default,,0,0,0,,-Fang, get ready!\N-You won this time, BoBoiBoy.
+Dialogue: 0,0:19:48.80,0:19:51.00,Default,,0,0,0,,Hey, Fang!\NWhere do you think you're going?
+Dialogue: 0,0:19:51.68,0:19:55.16,Default,,0,0,0,,This team is now dissolved.\NYou still lost despite playing dirty.
+Dialogue: 0,0:19:55.24,0:19:58.56,Default,,0,0,0,,-Weaklings.\N-What did you just say?
+Dialogue: 0,0:20:00.36,0:20:02.04,Default,,0,0,0,,Calm down!
+Dialogue: 0,0:20:02.12,0:20:05.60,Default,,0,0,0,,Before you get into a fight,\NI just want to ask.
+Dialogue: 0,0:20:05.68,0:20:11.84,Default,,0,0,0,,Who was the one that dared to destroy\Nthe school's goalpost?
+Dialogue: 0,0:20:15.24,0:20:17.44,Default,,0,0,0,,Why did Mr. Papa\Nhave to inform the vice principal?
+Dialogue: 0,0:20:17.52,0:20:20.68,Default,,0,0,0,,And why is it that I have\Nto stand here with you guys?
+Dialogue: 0,0:20:21.32,0:20:25.40,Default,,0,0,0,,Hush, don't question it, Mr. Boss!\NThe vice principal is scary!
+Dialogue: 0,0:20:27.92,0:20:30.80,Default,,0,0,0,,{\an8}{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.88,0:20:33.96,Default,,0,0,0,,{\an8}{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:34.04,0:20:37.52,Default,,0,0,0,,{\an8}{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.60,0:20:41.12,Default,,0,0,0,,{\an8}{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:41.20,0:20:44.32,Default,,0,0,0,,{\an8}{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:44.40,0:20:47.64,Default,,0,0,0,,{\an8}{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.72,0:20:50.96,Default,,0,0,0,,{\an8}{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:51.04,0:20:54.48,Default,,0,0,0,,{\an8}{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.56,0:20:58.04,Default,,0,0,0,,{\an8}{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:58.12,0:21:02.72,Default,,0,0,0,,{\an8}{\i1}C'mon, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.80,0:21:07.52,Default,,0,0,0,,{\an8}{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:08.24,0:21:11.20,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:11.28,0:21:14.64,Default,,0,0,0,,{\an8}{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.72,0:21:18.32,Default,,0,0,0,,{\an8}{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.40,0:21:21.08,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:21.16,0:21:24.52,Default,,0,0,0,,{\an8}{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.60,0:21:27.88,Default,,0,0,0,,{\an8}{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:27.96,0:21:30.96,Default,,0,0,0,,{\an8}{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:31.04,0:21:34.52,Default,,0,0,0,,{\an8}{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.60,0:21:37.68,Default,,0,0,0,,{\an8}{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:37.76,0:21:41.56,Default,,0,0,0,,{\an8}{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.64,0:21:44.52,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.60,0:21:48.16,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:48.24,0:21:51.80,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:51.88,0:21:55.04,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:55.12,0:21:58.92,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:59.00,0:22:01.00,Default,,0,0,0,,Subtitle translation by:
